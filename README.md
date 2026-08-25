@@ -19,3 +19,16 @@ devtaminnodeapimongodb/
 ├── .gitignore            # Git exclusion rules
 ├── package.json          # Project dependencies and scripts
 └── server.js             # Main server entry point and API routes
+### How to Run the Server
+
+1. Open your terminal in the project directory.
+2. Start your backend application:
+   * Development mode (with auto-reload):
+     ```bash
+     npm run dev
+     ```
+   * Standard startup:
+     ```bash
+     node server.js
+     ```
+3. The server will run locally at `http://localhost:3000`.
