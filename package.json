@@ -1,32 +1,13 @@
 {
-<<<<<<< HEAD
-  "name": "devtaminnodeapimongodb",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-=======
   "name": "node-api",
   "version": "1.0.0",
   "description": "",
   "main": "server.js",
->>>>>>> 4e588b7ebc25ce8bfa08520e8ea8835dcc1d2eb4
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "serve": "node server.js",
     "dev": "nodemon server.js"
   },
-<<<<<<< HEAD
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "dotenv": "^16.0.3",
-    "express": "^4.18.2",
-    "mongoose": "^6.9.2"
-  },
-  "devDependencies": {
-    "nodemon": "^2.0.20"
-=======
   "dependencies": {
     "dotenv": "^17.4.2",
     "env": "^0.0.2",
@@ -36,6 +17,5 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.0"
->>>>>>> 4e588b7ebc25ce8bfa08520e8ea8835dcc1d2eb4
   }
 }
