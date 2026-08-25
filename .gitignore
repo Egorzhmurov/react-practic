@@ -1,0 +1,16 @@
+<<<<<<< HEAD
+package-lock.json
+node_modules/*
+
+.idea/*
+
+images/*
+
+!images/.gitkeep
+
+config.js
+.env
+=======
+node_modules
+.env
+>>>>>>> 4e588b7ebc25ce8bfa08520e8ea8835dcc1d2eb4
