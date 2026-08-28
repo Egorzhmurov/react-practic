@@ -31,4 +31,4 @@ devtaminnodeapimongodb/
      ```bash
      node server.js
      ```
-3. The server will run locally at `http://localhost:3000`.
+3. The server will run locally at `http://localhost:4000`.

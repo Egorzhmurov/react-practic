@@ -58,6 +58,20 @@ app.put("/products/:id", async (req, res) => {
   }
 });
 
+app.delete("/products/:id", async (req, res) => {
+  try {
+    const { id } = req.params;
+    const product = await Product.findByIdAndDelete(id);
+    if (!product) {
+      return res.status(404).json({ message: `cannot find product ${id}` });
+    }
+    res.status(200).json(product);
+  } catch (error) {
+    console.log(error.message);
+    res.status(500).json({ message: error.message });
+  }
+});
+
 // Create a new product
 app.post("/products", async (req, res) => {
   try {
@@ -95,7 +109,7 @@ mongoose
           image: "https://images.pexels.com/photos/7214602/pexels-photo-7214602.jpeg"
         },
         {
-          name: "Alex",
+          name: "Orange",
           quantity: 0,
           price: 1,
           image: "https://images.pexels.com/photos/12815076/pexels-photo-12815076.jpeg"
