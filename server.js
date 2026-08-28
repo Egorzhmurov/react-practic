@@ -109,7 +109,7 @@ mongoose
           image: "https://images.pexels.com/photos/7214602/pexels-photo-7214602.jpeg"
         },
         {
-          name: "Orange",
+          name: "Melon",
           quantity: 0,
           price: 1,
           image: "https://images.pexels.com/photos/12815076/pexels-photo-12815076.jpeg"
